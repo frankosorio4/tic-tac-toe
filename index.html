@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-tac-toe</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .table {
+            display: grid;
+            grid-template-columns: repeat(3, 100px);
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .cell {
+            display: flex;
+            background-color: pink;
+            width: 100px;
+            height: 100px;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        #resetGame {
+            cursor: pointer;
+            margin-top: 20px;
+            height: 40px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body style="background-color: gray;">
+
+    <h1>Tic-tac-toe</h1>
+
+    <h2>Choose a player: the first move will be X</h2>
+
+    <h2>Player 1: X</h2>
+    <h2>Player 2: O</h2>
+
+    <div id="table" class="table">
+        <button id="cell1" class="cell" onclick="assignValue('cell1')"></button>
+        <button id="cell2" class="cell" onclick="assignValue('cell2')"></button>
+        <button id="cell3" class="cell" onclick="assignValue('cell3')"></button>
+        <button id="cell4" class="cell" onclick="assignValue('cell4')"></button>
+        <button id="cell5" class="cell" onclick="assignValue('cell5')"></button>
+        <button id="cell6" class="cell" onclick="assignValue('cell6')"></button>
+        <button id="cell7" class="cell" onclick="assignValue('cell7')"></button>
+        <button id="cell8" class="cell" onclick="assignValue('cell8')"></button>
+        <button id="cell9" class="cell" onclick="assignValue('cell9')"></button>
+    </div>
+
+    <button id="resetGame">Reset game</button>
+
+</body>
+<script src="script.js"></script>
+
+</html>
